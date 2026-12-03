@@ -1,0 +1,67 @@
+-- ============================================================
+-- Inventory & Stock Movement Dashboard - DAX Measures
+-- Company Project: Inventory & Stock Movement Dashboard
+-- Table name in Power BI: Inventory
+-- (Get Data from data/inventory_stock_data.csv, then rename
+--  the table to Inventory, or replace Inventory below with
+--  the exact table name Power BI gives it.)
+-- Create each measure with Home > New Measure and paste the
+-- formula under its name.
+-- ============================================================
+
+Total Products =
+COUNTROWS ( Inventory )
+
+Total Current Stock =
+SUM ( Inventory[current_stock] )
+
+Total Stock Value =
+SUM ( Inventory[stock_value_inr] )
+
+Total Stock In =
+SUM ( Inventory[stock_in] )
+
+Total Stock Out =
+SUM ( Inventory[stock_out] )
+
+Net Stock Movement =
+[Total Stock In] - [Total Stock Out]
+
+Low Stock Items =
+CALCULATE (
+    COUNTROWS ( Inventory ),
+    Inventory[stock_status] = "Low Stock"
+)
+
+Out of Stock Items =
+CALCULATE (
+    COUNTROWS ( Inventory ),
+    Inventory[stock_status] = "Out of Stock"
+)
+
+In Stock Items =
+CALCULATE (
+    COUNTROWS ( Inventory ),
+    Inventory[stock_status] = "In Stock"
+)
+
+Items Needing Reorder =
+[Low Stock Items] + [Out of Stock Items]
+
+Reorder Alert Share % =
+DIVIDE ( [Items Needing Reorder], [Total Products] ) * 100
+
+Average Unit Cost =
+AVERAGE ( Inventory[unit_cost_inr] )
+
+Average Current Stock per Product =
+DIVIDE ( [Total Current Stock], [Total Products] )
+
+Stock Value per Product =
+DIVIDE ( [Total Stock Value], [Total Products] )
+
+Low Stock Value =
+CALCULATE (
+    SUM ( Inventory[stock_value_inr] ),
+    Inventory[stock_status] = "Low Stock"
+)

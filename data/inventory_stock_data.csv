@@ -1,0 +1,49 @@
+product_id,product_name,category,warehouse,movement_date,stock_in,stock_out,current_stock,reorder_level,unit_cost_inr,stock_value_inr,stock_status
+INV-001,Steel Sheet 2mm,Raw Materials,Central Warehouse,2026-11-26,120,85,185,50,1450,268250,In Stock
+INV-002,Aluminium Rod 12mm,Raw Materials,North Warehouse,2026-11-24,200,160,140,60,320,44800,In Stock
+INV-003,Copper Wire Coil 50m,Raw Materials,Central Warehouse,2026-11-18,60,60,0,25,2800,0,Out of Stock
+INV-004,PVC Granules 25kg Bag,Raw Materials,South Warehouse,2026-11-27,90,55,110,40,950,104500,In Stock
+INV-005,Rubber Sheet 5mm,Raw Materials,West Warehouse,2026-11-21,80,70,36,40,780,28080,Low Stock
+INV-006,Industrial Adhesive 20L,Raw Materials,Central Warehouse,2026-11-25,45,30,38,20,1650,62700,In Stock
+INV-007,Stainless Steel Bolt M8 Pack of 100,Raw Materials,North Warehouse,2026-11-28,300,210,240,100,450,108000,In Stock
+INV-008,Brass Fitting 15mm,Raw Materials,South Warehouse,2026-11-20,150,120,65,50,210,13650,In Stock
+INV-009,Carbon Steel Pipe 3m,Raw Materials,West Warehouse,2026-11-22,70,45,58,30,890,51620,In Stock
+INV-010,Plastic Resin Pellets 25kg Bag,Raw Materials,Central Warehouse,2026-11-27,100,75,95,40,720,68400,In Stock
+INV-011,Electric Motor 1HP,Finished Goods,Central Warehouse,2026-11-28,40,28,36,10,8500,306000,In Stock
+INV-012,Water Pump Assembly,Finished Goods,North Warehouse,2026-11-25,35,22,28,10,6200,173600,In Stock
+INV-013,Control Panel Unit,Finished Goods,South Warehouse,2026-11-19,20,20,0,5,12500,0,Out of Stock
+INV-014,LED Panel Light 40W,Finished Goods,West Warehouse,2026-11-26,120,95,75,30,1100,82500,In Stock
+INV-015,Ceiling Fan 1200mm,Finished Goods,Central Warehouse,2026-11-27,80,60,64,25,1750,112000,In Stock
+INV-016,Power Cable Assembly 10m,Finished Goods,North Warehouse,2026-11-23,90,70,38,40,650,24700,Low Stock
+INV-017,Industrial Valve 50mm,Finished Goods,South Warehouse,2026-11-24,50,35,29,15,3400,98600,In Stock
+INV-018,Air Filter Unit,Finished Goods,West Warehouse,2026-11-21,60,48,18,20,980,17640,Low Stock
+INV-019,Hydraulic Cylinder,Finished Goods,Central Warehouse,2026-11-20,25,18,14,8,9800,137200,In Stock
+INV-020,Gearbox Assembly,Finished Goods,North Warehouse,2026-11-18,18,12,6,6,15200,91200,Low Stock
+INV-021,Conveyor Belt Section 5m,Finished Goods,South Warehouse,2026-11-22,30,24,18,10,4200,75600,In Stock
+INV-022,Pressure Gauge Unit,Finished Goods,West Warehouse,2026-11-25,70,55,41,25,1350,55350,In Stock
+INV-023,Corrugated Box Large,Packaging,Central Warehouse,2026-11-28,500,420,380,150,85,32300,In Stock
+INV-024,Corrugated Box Medium,Packaging,North Warehouse,2026-11-27,450,380,310,150,60,18600,In Stock
+INV-025,Bubble Wrap Roll 100m,Packaging,South Warehouse,2026-11-24,80,65,44,30,550,24200,In Stock
+INV-026,Stretch Film Roll,Packaging,West Warehouse,2026-11-26,110,90,52,40,380,19760,In Stock
+INV-027,Packaging Tape Roll,Packaging,Central Warehouse,2026-11-17,200,200,0,60,95,0,Out of Stock
+INV-028,Wooden Pallet Standard,Packaging,North Warehouse,2026-11-23,90,60,68,30,750,51000,In Stock
+INV-029,Foam Insert Sheet,Packaging,South Warehouse,2026-11-21,150,130,30,35,120,3600,Low Stock
+INV-030,Shrink Wrap Roll,Packaging,West Warehouse,2026-11-25,100,80,47,35,420,19740,In Stock
+INV-031,Ball Bearing 6205,Spare Parts,Central Warehouse,2026-11-27,180,140,96,50,260,24960,In Stock
+INV-032,Drive Belt V-Type,Spare Parts,North Warehouse,2026-11-24,90,75,33,30,480,15840,In Stock
+INV-033,Mechanical Seal Kit,Spare Parts,South Warehouse,2026-11-20,60,50,14,15,890,12460,Low Stock
+INV-034,Motor Brush Set,Spare Parts,West Warehouse,2026-11-22,120,100,44,40,180,7920,In Stock
+INV-035,Fuse Assortment Box,Spare Parts,Central Warehouse,2026-11-19,70,70,0,20,350,0,Out of Stock
+INV-036,Switchgear Contactor,Spare Parts,North Warehouse,2026-11-25,45,32,26,12,2100,54600,In Stock
+INV-037,Roller Chain 10ft,Spare Parts,South Warehouse,2026-11-23,55,40,31,15,1250,38750,In Stock
+INV-038,Gasket Set Assorted,Spare Parts,West Warehouse,2026-11-26,130,110,58,45,240,13920,In Stock
+INV-039,Oil Seal Kit,Spare Parts,Central Warehouse,2026-11-21,85,70,27,25,410,11070,In Stock
+INV-040,Spring Assortment Kit,Spare Parts,North Warehouse,2026-11-18,65,58,12,20,520,6240,Low Stock
+INV-041,Cutting Oil 5L,Consumables,Central Warehouse,2026-11-26,60,45,39,20,620,24180,In Stock
+INV-042,Industrial Lubricant 20L,Consumables,South Warehouse,2026-11-27,40,28,24,12,2400,57600,In Stock
+INV-043,Cleaning Solvent 10L,Consumables,West Warehouse,2026-11-22,50,42,15,18,850,12750,Low Stock
+INV-044,Welding Rod Pack 20kg,Consumables,North Warehouse,2026-11-25,75,60,43,25,1100,47300,In Stock
+INV-045,Abrasive Disc Pack of 25,Consumables,Central Warehouse,2026-11-28,140,115,72,40,390,28080,In Stock
+INV-046,Safety Gloves Pair,Consumables,South Warehouse,2026-11-24,250,210,88,80,150,13200,In Stock
+INV-047,Cotton Waste Bag 10kg,Consumables,West Warehouse,2026-11-20,90,90,0,30,280,0,Out of Stock
+INV-048,Machine Coolant 20L,Consumables,North Warehouse,2026-11-23,35,22,21,10,1950,40950,In Stock

@@ -1,0 +1,16 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Excel and Power BI temporary files
+~$*.xlsx
+~$*.pbix
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors
+.vscode/
+.idea/
